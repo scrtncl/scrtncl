@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal-v3.gif" alt="scrtncl — Carl Benedict C. Enriquez. First-year Computer Science student at Angeles University Foundation. Building useful software." width="100%">
+  <img src="assets/terminal-v4.gif" alt="scrtncl — Carl Benedict C. Enriquez. First-year Computer Science student at Angeles University Foundation. Building useful software." width="100%">
 </p>
 
 <p align="center">
