@@ -1,71 +1,165 @@
 <p align="center">
-  <img src="assets/terminal-v4.gif" alt="scrtncl — Carl Benedict C. Enriquez. First-year Computer Science student at Angeles University Foundation. Building useful software." width="100%">
+  <picture>
+    <source media="(max-width: 620px)" srcset="assets/terminal-mobile-v5.png">
+    <img src="assets/terminal-v5.gif" alt="scrtncl - Carl Benedict C. Enriquez. Colorful ASCII portrait and name." width="100%">
+  </picture>
 </p>
+
+<br>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/carl-benedict-enriquez-26a61b425/"><img src="assets/linkedin-v2.svg" alt="Connect on LinkedIn" height="34"></a>
-  <a href="#selected-work"><img src="assets/projects-v2.svg" alt="Explore selected projects" height="34"></a>
-  <a href="https://www.facebook.com/carl.benedict.c.enriquez"><img src="assets/facebook-v2.svg" alt="Connect on Facebook" height="34"></a>
+  <a href="https://www.linkedin.com/in/carl-benedict-enriquez-26a61b425/"><img src="assets/linkedin-v2.svg" alt="Connect on LinkedIn" height="36"></a>
+  &nbsp;&nbsp;
+  <a href="assets/Carl-Benedict-Enriquez-Resume.pdf"><img src="assets/resume-button.svg" alt="Read my resume PDF" height="36"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.facebook.com/carl.benedict.c.enriquez"><img src="assets/facebook-v2.svg" alt="Connect on Facebook" height="36"></a>
 </p>
 
-Hey there! I'm Carl, a curious first-year CS student who loves building practical tools. I build with AI assistance while strengthening my programming fundamentals.
+<br>
+
+Hey there! I'm **Carl Benedict C. Enriquez**, a first-year **BS Computer Science** student at **Angeles University Foundation**.
+
+I follow interesting problems and build practical tools that make work easier. My projects span IT troubleshooting, electricity budgeting, and websites for local businesses.
+
+<br>
 
 ## Selected work
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<a href="https://github.com/scrtncl/Ultimate-IT-Tool"><img src="assets/it-cover-v2.png" alt="Actual Network Doctor interface showing sample diagnostic results" width="100%"></a>
-<h3><a href="https://github.com/scrtncl/Ultimate-IT-Tool">Ultimate IT Tool</a></h3>
-<p>A local IT troubleshooting tool with a web dashboard for system and network checks.</p>
-<p><sub>Personal project · Working and improving</sub></p>
-<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square" alt="HTML"> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square" alt="CSS"></p>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/mrmeralco/TeamOhmMyGrid"><img src="assets/team-cover-v2.png" alt="Actual KuryenTipid mobile budgeting interface with redacted identifiers" width="100%"></a>
-<h3><a href="https://github.com/mrmeralco/TeamOhmMyGrid">KuryenTipid</a></h3>
-<p>A mobile electricity budgeting application developed for Meralco IDOL Hackathon 2026.</p>
-<p><sub>Core team member · Ohm My Grid</sub></p>
-<p><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square" alt="TypeScript"> <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React Native"> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&amp;logoColor=black" alt="Supabase"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square" alt="PostgreSQL"></p>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/scrtncl/kodigo-web-studio"><img src="assets/kodigo-cover-v2.svg" alt="Kodigo Web Studio concept illustration from the project repository" width="100%"></a>
-<h3><a href="https://github.com/scrtncl/kodigo-web-studio">Kodigo Web Studio</a></h3>
-<p>A responsive web studio proposal with service packages and interactive financial calculators.</p>
-<p><sub>Personal project · Academic proposal</sub></p>
-<p><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square" alt="HTML"> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square" alt="CSS"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square" alt="JavaScript"> <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square" alt="Bootstrap"></p>
-</td>
-</tr>
-</table>
+<br>
 
-<sub>Network Doctor shows sample results. KuryenTipid shows the project interface. Kodigo uses the project's concept illustration.</sub>
+### [Ultimate IT Tool ↗](https://github.com/scrtncl/Ultimate-IT-Tool)
+
+**Personal project · Working and actively improving**
+
+A local IT troubleshooting tool that brings system and network checks into one web dashboard. It helps organize connection information, diagnostic findings, and possible next steps.
+
+<br>
+
+<a href="https://github.com/scrtncl/Ultimate-IT-Tool"><img src="assets/network-interface-tour.gif" alt="Interface tour from actual repository screenshots: network overview, sample diagnosis, and network map. This is not a live diagnostic recording." width="100%"></a>
+
+<sub>Interface tour from repository screenshots. The diagnosis screen contains sample results; this is not a live diagnostic recording.</sub>
+
+<br>
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square" alt="CSS">
+</p>
+
+[Explore the repository →](https://github.com/scrtncl/Ultimate-IT-Tool)
+
+<br><br>
+
+---
+
+<br>
+
+### [KuryenTipid ↗](https://github.com/mrmeralco/TeamOhmMyGrid)
+
+**Core team member · Ohm My Grid · Meralco IDOL Hackathon 2026**
+
+A mobile application developed with my team to explore proactive electricity budgeting through bill scanning, consumption tracking, and an English/Taglish AI assistant.
+
+**My role:** Core member of the team that developed the application.
+
+<br>
+
+<a href="https://github.com/mrmeralco/TeamOhmMyGrid"><img src="assets/kuryentipid-montage.png" alt="Three KuryenTipid screens from the team's public presentation: bill review, Ask Tipi, and simulated smart plugs." width="100%"></a>
+
+<sub>Project screen montage from the team's public hackathon presentation.</sub>
+
+<br>
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React Native">
+  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&amp;logo=expo&amp;logoColor=white" alt="Expo">
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&amp;logo=supabase&amp;logoColor=black" alt="Supabase">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square" alt="PostgreSQL">
+</p>
+
+[Explore the team repository →](https://github.com/mrmeralco/TeamOhmMyGrid)
+
+<br><br>
+
+---
+
+<br>
+
+### [Kodigo Web Studio ↗](https://github.com/scrtncl/kodigo-web-studio)
+
+**Personal project · Academic business proposal**
+
+A responsive website exploring a web design service for local small businesses. It combines service packages, a portfolio, business planning, and interactive financial calculators.
+
+<br>
+
+<p align="center"><a href="https://github.com/scrtncl/kodigo-web-studio"><img src="assets/kodigo-cover-v2.svg" alt="Kodigo Web Studio concept illustration from its repository" width="700"></a></p>
+
+<sub>Concept illustration from the project, rather than a website screenshot.</sub>
+
+<br>
+
+<p>
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square" alt="CSS">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square" alt="Bootstrap">
+</p>
+
+[Explore the repository →](https://github.com/scrtncl/kodigo-web-studio)
+
+<br><br>
 
 ## Tech Stack & Tooling
 
+<br>
+
 **Coursework foundations**
 
-<p><img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,java&amp;theme=dark" alt="HTML, CSS, JavaScript, Bootstrap, and Java" height="54"></p>
+<br>
+
+<p><img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,java&amp;theme=dark" alt="HTML, CSS, JavaScript, Bootstrap, and Java" height="64"></p>
+
+<br><br>
 
 **Explored through AI-assisted projects**
 
-<p><img src="https://skillicons.dev/icons?i=ts,python,postgres,react,supabase&amp;theme=dark" alt="TypeScript, Python, PostgreSQL, React Native ecosystem, and Supabase" height="54"></p>
+<br>
 
-React Native uses the React ecosystem; Expo is also part of the KuryenTipid project stack.
+<p><img src="https://skillicons.dev/icons?i=ts,python,postgres,react,supabase&amp;theme=dark" alt="TypeScript, Python, PostgreSQL, the React Native ecosystem, and Supabase" height="64"></p>
 
-I build with AI assistance while strengthening my programming fundamentals.
+I build with AI assistance while strengthening my programming fundamentals. Project technology lists describe the tools used in each repository.
 
-## Education and experience
+<br><br>
 
-- **Angeles University Foundation** — BS Computer Science, 2026–present.
-- **Meralco IDOL Hackathon 2026** — Core member of Ohm My Grid, developing KuryenTipid.
+## Education & experience
+
+<br>
+
+**Angeles University Foundation**<br>
+BS Computer Science · 2026–present
+
+<br>
+
+**Meralco IDOL Hackathon 2026**<br>
+Core member of Ohm My Grid, developing KuryenTipid.
+
+<br>
 
 [More background and credentials on LinkedIn ↗](https://www.linkedin.com/in/carl-benedict-enriquez-26a61b425/)
+
+<br><br>
 
 ## Currently improving
 
 I'm continuing to improve **Ultimate IT Tool** and learning from each project I build.
 
 Have an interesting problem or an idea to explore? [Connect with me on LinkedIn.](https://www.linkedin.com/in/carl-benedict-enriquez-26a61b425/)
+
+<br><br>
 
 ---
 
