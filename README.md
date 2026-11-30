@@ -62,7 +62,7 @@ A local IT troubleshooting tool that brings system and network checks into one w
 
 A mobile application developed with my team to explore proactive electricity budgeting through bill scanning, consumption tracking, and an English/Taglish AI assistant.
 
-**My role:** Core member of the team that developed the application.
+**My role:** Core team member and major contributor to the application. I also served as one of the team's pitchers during the hackathon.
 
 <br>
 
@@ -145,7 +145,12 @@ BS Computer Science · 2026–present
 <br>
 
 **Meralco IDOL Hackathon 2026**<br>
-Core member of Ohm My Grid, developing KuryenTipid.
+Core team member, major app contributor, and one of the team's pitchers for KuryenTipid.
+
+<br>
+
+**Certificate of Participation**<br>
+Meralco IDOL Hackathon 2026
 
 <br>
 
