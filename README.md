@@ -12,7 +12,7 @@
   &nbsp;
   <a href="assets/Carl-Benedict-Enriquez-Resume.pdf"><img src="assets/resume-v4.svg" alt="Read my resume PDF" height="32"></a>
   &nbsp;
-  <a href="https://www.facebook.com/carl.benedict.c.enriquez"><img src="assets/facebook-v4.svg" alt="Connect on Facebook" height="32"></a>
+  <a href="mailto:carl.benedict.c.enriquez@gmail.com"><img src="assets/gmail.svg" alt="Email me at carl.benedict.c.enriquez@gmail.com" height="32"></a>
 </p>
 
 <br>
@@ -20,6 +20,8 @@
 Hey there! I'm **Carl Benedict C. Enriquez**, a first-year **BS Computer Science** student at **Angeles University Foundation**.
 
 I follow interesting problems and build practical tools that make work easier. My projects span IT troubleshooting, electricity budgeting, and websites for local businesses.
+
+I'm especially curious about emerging technology and the growing capabilities and possibilities of AI.
 
 <br>
 
