@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="32" viewBox="0 0 108 32" role="img" aria-label="Gmail">
+<rect x=".5" y=".5" width="107" height="31" rx="6" fill="#ffffff" stroke="#dadce0"/>
+<path d="M10 23V10.5" fill="none" stroke="#4285f4" stroke-width="3.3" stroke-linejoin="round"/>
+<path d="M28 23V10.5" fill="none" stroke="#34a853" stroke-width="3.3" stroke-linejoin="round"/>
+<path d="M10 10.5L19 17L28 10.5" fill="none" stroke="#ea4335" stroke-width="3.3" stroke-linejoin="round"/>
+<path d="M28 10.5V15" fill="none" stroke="#fbbc04" stroke-width="3.3"/>
+<text x="38" y="21" fill="#3c4043" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500">Gmail</text>
+</svg>

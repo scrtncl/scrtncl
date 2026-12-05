@@ -12,7 +12,7 @@
   &nbsp;
   <a href="assets/Carl-Benedict-Enriquez-Resume.pdf"><img src="assets/resume-v4.svg" alt="Read my resume PDF" height="32"></a>
   &nbsp;
-  <a href="mailto:carl.benedict.c.enriquez@gmail.com"><img src="assets/gmail.svg" alt="Email me at carl.benedict.c.enriquez@gmail.com" height="32"></a>
+  <a href="mailto:carl.benedict.c.enriquez@gmail.com"><img src="assets/gmail-v2.svg" alt="Email me at carl.benedict.c.enriquez@gmail.com" height="32"></a>
 </p>
 
 <br>
