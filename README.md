@@ -8,11 +8,11 @@
 <br>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/carl-benedict-enriquez-26a61b425/"><img src="assets/linkedin-v3.svg" alt="Connect on LinkedIn" height="32"></a>
+  <a href="https://www.linkedin.com/in/carl-benedict-enriquez-26a61b425/"><img src="assets/linkedin-v4.svg" alt="Connect on LinkedIn" height="32"></a>
   &nbsp;
-  <a href="assets/Carl-Benedict-Enriquez-Resume.pdf"><img src="assets/resume-v3.svg" alt="Read my resume PDF" height="32"></a>
+  <a href="assets/Carl-Benedict-Enriquez-Resume.pdf"><img src="assets/resume-v4.svg" alt="Read my resume PDF" height="32"></a>
   &nbsp;
-  <a href="https://www.facebook.com/carl.benedict.c.enriquez"><img src="assets/facebook-v3.svg" alt="Connect on Facebook" height="32"></a>
+  <a href="https://www.facebook.com/carl.benedict.c.enriquez"><img src="assets/facebook-v4.svg" alt="Connect on Facebook" height="32"></a>
 </p>
 
 <br>
