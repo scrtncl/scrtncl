@@ -121,4 +121,5 @@ I'm continuing to improve **Ultimate IT Tool** and learning from each project I 
 Have an interesting problem or an idea to explore? [Connect with me on LinkedIn.](https://www.linkedin.com/in/carl-benedict-enriquez-26a61b425/)
 <br><br>
 
----<sub>scrtncl · Explore. Build. Improve.</sub>
+---
+<sub>scrtncl · Explore. Build. Improve.</sub>
