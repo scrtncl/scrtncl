@@ -13,6 +13,11 @@
 </p>
 
 
+
+
+
+
+
 Hey there! I'm **Carl Benedict C. Enriquez**, a first-year **BS Computer Science** student at **Angeles University Foundation**.
 I follow interesting problems and build practical tools that make work easier. My projects span IT troubleshooting, electricity budgeting, and websites for local businesses.
 I'm especially curious about emerging technology and the growing capabilities and possibilities of AI.
