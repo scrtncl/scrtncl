@@ -41,6 +41,7 @@ A local IT troubleshooting tool that brings system and network checks into one w
 
 [Explore the repository →](https://github.com/scrtncl/Ultimate-IT-Tool)
 <br>
+
 ---
 
 ### [KuryenTipid ↗](https://github.com/mrmeralco/TeamOhmMyGrid)
@@ -65,6 +66,7 @@ A mobile application developed with my team to explore proactive electricity bud
 
 [Explore the team repository →](https://github.com/mrmeralco/TeamOhmMyGrid)
 <br>
+
 ---
 
 ### [Kodigo Web Studio ↗](https://github.com/scrtncl/kodigo-web-studio)
