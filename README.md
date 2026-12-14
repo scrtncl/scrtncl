@@ -12,7 +12,11 @@
   <a href="mailto:carl.benedict.c.enriquez@gmail.com"><img src="assets/gmail-v2.svg" alt="Email me at carl.benedict.c.enriquez@gmail.com" height="32"></a>
 </p>
 
-Hey there! I'm **Carl Benedict C. Enriquez**, a first-year **BS Computer Science** student at **Angeles University Foundation**.
+### Hey there! I'm Carl Benedict C. Enriquez 👋
+
+> One AI answer, ten new tabs. Never run out of <i>whys</i>.
+
+I am a first-year **BS Computer Science** student at **Angeles University Foundation**.
 I follow interesting problems and build practical tools that make work easier. My projects span IT troubleshooting, electricity budgeting, and websites for local businesses.
 I'm especially curious about emerging technology and the growing capabilities and possibilities of AI.
 <br>
