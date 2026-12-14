@@ -40,7 +40,7 @@ A local IT troubleshooting tool that brings system and network checks into one w
 </p>
 
 [Explore the repository →](https://github.com/scrtncl/Ultimate-IT-Tool)
-<br>
+<br><br>
 
 ---
 
