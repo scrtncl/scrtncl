@@ -23,11 +23,9 @@ I follow interesting problems and build practical tools that make work easier. M
 
 I'm especially curious about emerging technology and the growing capabilities and possibilities of AI.
 
-<br>
 
 ## Selected work
 
-<br>
 
 ### [Ultimate IT Tool ↗](https://github.com/scrtncl/Ultimate-IT-Tool)
 
