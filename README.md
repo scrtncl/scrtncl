@@ -65,7 +65,7 @@ A mobile application developed with my team to explore proactive electricity bud
 </p>
 
 [Explore the team repository →](https://github.com/mrmeralco/TeamOhmMyGrid)
-<br>
+<br><br>
 
 ---
 
@@ -87,7 +87,7 @@ A responsive website exploring a web design service for local small businesses. 
 </p>
 
 [Explore the repository →](https://github.com/scrtncl/kodigo-web-studio)
-<br>
+<br><br>
 
 ## Tech Stack & Tooling
 
