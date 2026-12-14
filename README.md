@@ -36,7 +36,7 @@ A local IT troubleshooting tool that brings system and network checks into one w
 </p>
 
 [Explore the repository →](https://github.com/scrtncl/Ultimate-IT-Tool)
-
+<br>
 ---
 
 ### [KuryenTipid ↗](https://github.com/mrmeralco/TeamOhmMyGrid)
@@ -60,7 +60,7 @@ A mobile application developed with my team to explore proactive electricity bud
 </p>
 
 [Explore the team repository →](https://github.com/mrmeralco/TeamOhmMyGrid)
-
+<br>
 ---
 
 ### [Kodigo Web Studio ↗](https://github.com/scrtncl/kodigo-web-studio)
@@ -81,6 +81,7 @@ A responsive website exploring a web design service for local small businesses. 
 </p>
 
 [Explore the repository →](https://github.com/scrtncl/kodigo-web-studio)
+<br>
 
 ## Tech Stack & Tooling
 
@@ -93,6 +94,7 @@ A responsive website exploring a web design service for local small businesses. 
 <p><img src="https://skillicons.dev/icons?i=ts,python,postgres,react,supabase&amp;theme=dark" alt="TypeScript, Python, PostgreSQL, the React Native ecosystem, and Supabase" height="64"></p>
 
 I build with AI assistance while strengthening my programming fundamentals. Project technology lists describe the tools used in each repository.
+<br>
 
 ## Education & experience
 
@@ -106,10 +108,12 @@ Core team member, major app contributor, and one of the team's pitchers for Kury
 Meralco IDOL Hackathon 2026
 
 [More background and credentials on LinkedIn ↗](https://www.linkedin.com/in/carl-benedict-enriquez-26a61b425/)
+<br>
 
 ## Currently improving
 I'm continuing to improve **Ultimate IT Tool** and learning from each project I build.
 Have an interesting problem or an idea to explore? [Connect with me on LinkedIn.](https://www.linkedin.com/in/carl-benedict-enriquez-26a61b425/)
+<br>
 
 ---
 
